@@ -8,7 +8,7 @@
     "hono": "^4.12.12"
   },
   "devDependencies": {
-    "@fastly/cli": "^14.0.0",
+    "@fastly/cli": "^15.0.0",
     "typescript": "^6.0.2"
   },
   "scripts": {
